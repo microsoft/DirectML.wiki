@@ -1,4 +1,4 @@
-The table below comprises all of the PyTorch operators that have at least one GPU kernel. 
+The table below comprises PyTorch operators that have at least one GPU kernel. 
 
 The is_implemented column indicates the following DirectML support:
   - ✅ = the op has at least one DirectML kernel registered
